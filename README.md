@@ -27,14 +27,14 @@ El script:
 ✔ Genera un reporte profesional en Excel  
 ✔ Crea gráficos automáticamente  
 
-## ⏱ Impacto
+## Impacto
 
 | Proceso | Tiempo |
 |------|------|
 Proceso manual | ~2 horas |
 Proceso automatizado | < 30 segundos |
 
-## 🛠 Tecnologías utilizadas
+## Tecnologías utilizadas
 
 - Python
 - Pandas
