@@ -1,0 +1,18 @@
+# Excel Report Automation with Python
+
+This project automates the consolidation of multiple sales files
+and generates a professional Excel report with KPIs.
+
+Technologies:
+- Python
+- Pandas
+- XlsxWriter
+
+Features:
+- Automatic file consolidation
+- Data cleaning
+- KPI calculation
+- Automated Excel report generation
+
+Execution:
+python main.py
